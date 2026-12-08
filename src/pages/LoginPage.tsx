@@ -1,0 +1,1 @@
+export function LoginPage() { return <div style={{ padding: 20 }}><h2>Страница входа</h2></div>; }

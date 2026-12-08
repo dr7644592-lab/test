@@ -1,0 +1,1 @@
+export function NotFoundPage() { return <div style={{ padding: 20 }}><h2>404 — Страница не найдена</h2></div>; }

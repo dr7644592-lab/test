@@ -1,0 +1,1 @@
+export function TestingPage() { return <div><h2>Страница тестирования</h2></div>; }

@@ -1,0 +1,1 @@
+export function StatsPage() { return <div><h2>Страница статистики</h2></div>; }
